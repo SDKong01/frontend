@@ -1,0 +1,2 @@
+"""Monza Report Studio tests"""
+

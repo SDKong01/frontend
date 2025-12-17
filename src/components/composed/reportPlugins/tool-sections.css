@@ -1,0 +1,59 @@
+/* Tool Section Styling for EditorJS */
+
+.tool-section-header {
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #8b8b8b;
+    letter-spacing: 0.5px;
+    user-select: none;
+    pointer-events: none;
+    background-color: transparent;
+}
+
+/* Dark theme support */
+.dark .tool-section-header {
+    color: #a0a0a0;
+    border-top-color: #3a3a3a;
+}
+
+/* Ensure section headers don't interfere with tool interactions */
+.ce-popover__items .tool-section-header {
+    margin-top: 8px;
+    margin-bottom: 4px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e5e5;
+    color: #6366f1 ;
+}
+
+.ce-popover__items .tool-section-header:first-child {
+    margin-top: 0;
+    padding-top: 8px;
+    border-top: none;
+}
+
+.ce-popover-item:hover {
+  color: #6366f1 !important;
+}
+
+/* Style for Kainam section specifically */
+.tool-section-header[data-section-name="Kainam"] {
+    color: #6366f1;
+    font-weight: 700;
+}
+
+/* === Fix EditorJS header visual styles === */
+.ce-header {
+  font-weight: 600;
+  margin: 0.5em 0;
+}
+
+#report-editor h1 { font-size: 2rem !important; font-weight: 700; margin: .6em 0; }
+#report-editor h2 { font-size: 1.75rem !important; font-weight: 600; margin: .55em 0; }
+#report-editor h3 { font-size: 1.5rem !important;  font-weight: 600; margin: .5em 0; }
+#report-editor h4 { font-size: 1.25rem !important; font-weight: 600; margin: .4em 0; }
+#report-editor h5 { font-size: 1.1rem !important; font-weight: 600; margin: .3em 0; }
+#report-editor h6 { font-size: 1rem !important; font-weight: 500; margin: .2em 0; }
+
+

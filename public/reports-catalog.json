@@ -1,0 +1,76 @@
+{
+  "reports": [
+    {
+      "id": "a7c23f10-63a2-4dc4-92f3-6aa2324f1c9b",
+      "name": "Vehicle Sales",
+      "description": "",
+      "cubeId": "Vehicle Sales",
+      "cubeName": "Vehicle Sales",
+      "reportType": "pivot_table",
+      "author": "Current User",
+      "tags": [],
+      "category": "Sales",
+      "reportConfig": {
+        "selectedRows": [
+          {
+            "name": "Date",
+            "caption": "Date",
+            "type": "dimension",
+            "hasIssue": false,
+            "uniqueName": "Date",
+            "cardinality": 0
+          }
+        ],
+        "selectedColumns": [
+          {
+            "name": "Vehicle",
+            "caption": "Vehicle",
+            "type": "dimension",
+            "hasIssue": false,
+            "uniqueName": "Vehicle",
+            "cardinality": 0
+          }
+        ],
+        "selectedValues": [
+          {
+            "name": "Sales Revenue",
+            "caption": "Sales Revenue",
+            "type": "measure",
+            "hasIssue": false,
+            "uniqueName": "[Measures].[Sales Revenue]",
+            "groupName": "Measures",
+            "dataType": "NUMERIC"
+          }
+        ],
+        "selectedFilters": [],
+        "dateVariables": [],
+        "comparisons": []
+      },
+      "dataSource": "Default Monza Connection",
+      "createdAt": "2025-10-15T12:04:51.785Z",
+      "updatedAt": "2025-10-15T12:16:30.395Z",
+      "isStarred": false,
+      "metadata": {
+        "version": "1.0",
+        "dataSource": "Default Monza Connection",
+        "lastRunAt": "2025-10-15T12:16:30.395Z",
+        "runCount": 8,
+        "fileSize": "1.0 KB"
+      }
+    }
+  ],
+  "categories": [
+    "Sales",
+    "Dealer"
+  ],
+  "reportTypes": [
+    "pivot_table",
+    "chart",
+    "dashboard"
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2024-10-15T10:30:00Z",
+    "totalReports": 3
+  }
+}

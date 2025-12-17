@@ -1,0 +1,35 @@
+# Python Testing Requirements for Report Studio
+# Optimized for Windows compatibility - uses pre-built wheels
+
+# Core testing frameworks
+pytest>=7.4.0
+pytest-html>=4.0.0
+pytest-xdist>=3.5.0  # For parallel test execution
+pytest-timeout>=2.2.0  # For test timeouts
+pytest-json-report>=1.5.0  # For JSON reporting
+
+# Selenium for browser automation
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Playwright (alternative - optional, uncomment if needed)
+# playwright>=1.40.0
+# pytest-playwright>=0.4.0
+
+# API testing (minimal dependencies)
+requests>=2.31.0
+
+# Screenshot support (using newer version with pre-built wheels)
+Pillow>=10.3.0
+
+# Utilities
+python-dotenv>=1.0.0  # For environment variables
+
+# Optional: Advanced reporting (uncomment if needed)
+# allure-pytest>=2.13.0
+
+# Optional: Data validation (requires C compiler on Windows)
+# Install separately if needed: pip install pandas numpy
+# pandas>=2.0.0
+# numpy>=1.24.0
+
