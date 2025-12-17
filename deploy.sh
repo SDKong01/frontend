@@ -6,9 +6,9 @@
 set -e  # Exit on error
 
 # Configuration
-BUCKET_NAME="aiqos-frontend"
+BUCKET_NAME="columbia-frontend"
 REGION="us-east-2"
-AWS_PROFILE="aiqos-account"
+AWS_PROFILE="sdk+columbia"
 BUILD_DIR="./out"
 
 # Colors for output
